@@ -1,0 +1,21 @@
+main {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+figure figcaption {
+    text-align: center;
+    color: var(--Deep-Dark-Blue);
+    font-weight: 400;
+    padding: 2rem;
+}
+
+figure figcaption a:hover{
+    color: var(--Electric-Blue);
+}
+
+
+
+
+

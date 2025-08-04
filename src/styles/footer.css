@@ -1,0 +1,46 @@
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.725rem 2rem;
+    background: var(--Deep-Dark-Blue);
+    color: var(--Light-Cream);
+
+}
+
+.footer-menu {
+    display: flex;
+    align-items: center;
+    gap: 0.725rem;
+
+}
+
+.footer-menu ul li p{
+    font-weight: 600;
+}
+
+/* MEDIA QUERIES PARA RESPONSIVIDADE */
+@media (max-width: 768px) {
+    footer {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 1rem;
+    }
+  
+    .footer-menu {
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  
+    footer p {
+      flex: 1 1 100%;
+      font-size: 0.9rem;
+    }
+  
+    footer figure {
+      margin-top: 0.5rem;
+    }
+  }
